@@ -3,126 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>7 Kunstig intelligens — Datakort</title>
+  <title>Be KI om spørsmål — Mappeløftet</title>
   <link rel="stylesheet" href="css/stil.css">
 </head>
 <body>
-  <a class="skip-link" href="#innhold">Hopp til innhold</a>
-  <header class="site-header">
-    <div class="site-header-inner">
-      <a class="site-mark" href="index.html">Datakort</a>
-      <p class="site-kicker">Grunnleggende IKT i videregående</p>
-      <nav class="site-nav" aria-label="Moduler">
-        <ol>
-          <li><a href="index.html">Kjøreplan</a></li>
-          <li><a href="filhandtering.html">1 Filhåndtering</a></li>
-          <li><a href="tekstbehandling.html">2 Tekst</a></li>
-          <li><a href="regneark.html">3 Regneark</a></li>
-          <li><a href="presentasjon.html">4 Presentasjon</a></li>
-          <li><a href="samhandling.html">5 Samhandling</a></li>
-          <li><a href="sikkerhet.html">6 Sikkerhet</a></li>
-          <li><a href="ki.html" aria-current="page">7 KI</a></li>
-        </ol>
-      </nav>
-    </div>
-  </header>
-
-  <main id="innhold">
-    <article class="sheet">
-      <header class="page-intro">
-        <p class="module-kicker">Modul 7 av 7</p>
-        <h1>Praktisk bruk av KI</h1>
-        <p class="lede">Et språkverktøy er en sparringspartner med begrensninger du selv setter. Det er ikke en maskin som leverer inn for deg. Skolens regler gjelder foran denne siden.</p>
-        <div class="print-bar no-print">
-          <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
-          <p class="print-hint">Knappen åpner utskrift i nettleseren. Velg <strong>Lagre som PDF</strong>. Mac og PC bruker samme knapp. Navigasjon og knappen kommer ikke med.</p>
-        </div>
-        <noscript><p class="noscript-hint">Uten skript: trykk <kbd>Cmd</kbd>+<kbd>P</kbd> på Mac eller <kbd>Ctrl</kbd>+<kbd>P</kbd> på PC, og velg Lagre som PDF.</p></noscript>
-      </header>
-
-      <section>
-        <h2>Si hva verktøyet skal og ikke skal</h2>
-        <p>En nyttig beskjed har tre deler: hvem du er og hva du holder på med, hva du vil ha tilbake, og hva modellen ikke skal gjøre. Uten det får du en lang tekst som ser ferdig ut og som du ikke kan stå inne for.</p>
-        <div class="compare">
-          <figure class="example example-bad">
-            <figcaption>Dårlig</figcaption>
-            <p>«Skriv naturfagoppgaven min om isolasjon.»</p>
-            <p>Du har bedt om fasiten. Du får avsnitt du ikke har lest, kanskje med tall som ikke stemmer, og du limer dem inn.</p>
-          </figure>
-          <figure class="example example-good">
-            <figcaption>Bra</figcaption>
-            <p>«Jeg går på videregående og skriver selv. Foreslå fem spørsmål jeg bør svare på om isolasjon i et verkstedbygg. Ikke skriv selve teksten. Merk påstander jeg må sjekke i en kilde.»</p>
-            <p>Du får en liste. Svarene er dine. Det som høres ut som et faktum, sjekker du.</p>
-          </figure>
-        </div>
-        <p>Samme mønster på yrkesfag og studieforberedende: be om spørsmål, motargumenter, en disposisjon eller en forklaring av et begrep. Be den la være å skrive innleveringen.</p>
-      </section>
-
-      <section>
-        <h2>Sjekk det som høres sikkert ut</h2>
-        <p>Verktøyet kan finne på forfattere, tall og sitater. Det kalles ofte hallusinering. Teksten er formulert like stødig når den tar feil. Den kan også gjenta skjeve fremstillinger den har sett mye av.</p>
-        <div class="compare">
-          <figure class="example example-bad">
-            <figcaption>Dårlig</figcaption>
-            <p>Modellen oppgir en rapport og et sidetall. Du legger den i kildelista uten å åpne rapporten. Rapporten finnes ikke, eller sidetallet handler om noe annet.</p>
-          </figure>
-          <figure class="example example-good">
-            <figcaption>Bra</figcaption>
-            <p>Du tar ett tall eller ett sitat og finner det i en kilde du kan åpne. Finner du det ikke, bruker du det ikke. I innleveringen står det at du har brukt KI, hvis læreren krever det, og hva du brukte den til.</p>
-          </figure>
-        </div>
-        <p>Mac og PC er like her: verktøyet kjører i nettleseren eller i appen skolen tillater. Logg inn med den kontoen skolen har sagt. Ikke en tilfeldig privat konto med historikk du ikke vil ha på skolearbeid, og ikke omvendt, lim skolearbeid med personopplysninger inn i en åpen tjeneste.</p>
-      </section>
-
-      <section>
-        <h2>Dette laster du ikke opp</h2>
-        <div class="compare">
-          <figure class="example example-bad">
-            <figcaption>Dårlig</figcaption>
-            <ul>
-              <li>Medelevens tekst, «kan du forbedre denne»</li>
-              <li>Liste med navn og karakterer</li>
-              <li>Fødselsnummer, helseopplysninger, melding fra foresatte</li>
-              <li>Interne papirer, kundedata eller bilder fra praksisplassen</li>
-              <li>En prøve som ikke er lov å få hjelp til</li>
-            </ul>
-          </figure>
-          <figure class="example example-good">
-            <figcaption>Bra</figcaption>
-            <ul>
-              <li>Et generelt spørsmål uten navn</li>
-              <li>Din egen disposisjon, når faget tillater det</li>
-              <li>Et avsnitt du har skrevet selv, med spørsmål om det er uklart, hvis læreren har sagt ja</li>
-              <li>Ingenting fra praksis som kan identifisere en person eller en bedriftshemmelighet</li>
-            </ul>
-          </figure>
-        </div>
-        <p>En åpen språkmodell er ikke skolens lukkede mappe. Det du limer inn, kan bli liggende utenfor det du kontrollerer. Er du i tvil, la være, og spør læreren.</p>
-      </section>
-
-      <section class="oppgave">
-        <h2>Oppgave</h2>
-        <p>Bruk verktøyet skolen tillater. Har klassen ikke et: skriv den gode beskjeden på papir eller i dokumentet, og stopp der. Ikke opprett en ny konto i timen.</p>
-        <ol>
-          <li>Skriv om den dårlige beskjeden «skriv oppgaven min» til en beskjed med rolle, ramme og et forbud mot å skrive selve innleveringen. Bytt tema til noe du faktisk har i et fag.</li>
-          <li>Be om fem spørsmål eller en disposisjon, ikke en ferdig tekst.</li>
-          <li>Plukk én påstand i svaret. Sjekk den mot en kilde du kan åpne. Skriv én setning om hva som stemte, eller at du ikke fant det.</li>
-          <li>Se gjennom det du limte inn. Hvis det inneholder navn på andre, praksis eller en prøvetekst, skal det ikke sendes. Formuler spørsmålet på nytt uten de opplysningene.</li>
-        </ol>
-      </section>
-
-      <div class="print-bar no-print">
-        <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
-        <p class="print-hint">Mac: PDF-meny i Safari, eller destinasjon «Lagre som PDF» i Chrome og Edge. PC: «Lagre som PDF» eller «Microsoft Print to PDF».</p>
-      </div>
-    </article>
-  </main>
-
-  <footer class="site-footer no-print">
-    <p class="pager">
-      <a href="sikkerhet.html">Forrige: Sikkerhet</a>
-      <a href="index.html#samlet-oppgave">Samlet oppgave på forsiden</a>
+  <a class="skip-link" href="#ark">Hopp til arket</a>
+  <main class="sheet" id="ark">
+    <p class="toplink no-print"><a href="index.html">Alle ark</a></p>
+    <p class="print-bar no-print">
+      <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
     </p>
-  </footer>
+    <p class="print-hint no-print">Velg Lagre som PDF. Knappen og menyen kommer ikke med på arket. Mac og PC bruker samme knapp.</p>
+    <h1>Be KI om spørsmål</h1>
+    <p class="sub">Mappeløftet – elevark</p>
+    <hr class="rule">
+    <section class="cabinet">
+      <h2>Slik skal skapet ditt se ut:</h2>
+      <div class="tree">OneDrive
+  └ <strong>SKOLE</strong>
+      ├ <strong>MDD</strong>
+      │   ├ Noter
+      │   ├ Prosjekter
+      │   └ Innleveringer
+      ├ <strong>Norsk</strong>
+      └ <strong>… ett fag = én mappe</strong></div>
+    </section>
+    <h2 class="h-orange">Gjør dette én gang (10 min)</h2>
+    <ol class="steps">
+            <li><strong>Si rammen:</strong> hvem du er, hva du vil ha, og hva den ikke skal skrive.</li>
+      <li><strong>Be om hjelp til å tenke:</strong> fem spørsmål eller en disposisjon. Ikke «skriv oppgaven min».</li>
+      <li><strong>Du skriver selv:</strong> teksten i innleveringen er din.</li>
+      <li><strong>Sjekk ett faktum:</strong> åpne en kilde. Finner du det ikke, bruk det ikke.</li>
+      <li><strong>Ikke lim inn:</strong> andres tekst, karakterer, fødselsnummer eller noe fra praksis.</li>
+      <li><strong>Læreren først:</strong> regelen i faget gjelder foran dette arket.</li>
+      <li><strong>Lagre eget arbeid i SKOLE:</strong> samme navnemåte som ellers. Ikke «ki-svar endelig».</li>
+    </ol>
+    <h2 class="h-teal" id="taster">Hurtigtaster</h2>
+    <table aria-labelledby="taster">
+      <thead>
+        <tr><th scope="col">Hva</th><th scope="col">Tast</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Kopier, PC</td><td>Ctrl + C</td></tr>
+<tr><td>Lim inn, PC</td><td>Ctrl + V</td></tr>
+<tr><td>Kopier, Mac</td><td>Cmd + C</td></tr>
+<tr><td>Lim inn, Mac</td><td>Cmd + V</td></tr>
+<tr><td>Angre, PC / Mac</td><td>Ctrl + Z / Cmd + Z</td></tr>
+      </tbody>
+    </table>
+    <h2 class="h-teal" id="navn">Gode filnavn</h2>
+    <table aria-labelledby="navn">
+      <thead>
+        <tr><th scope="col">Dårlig ✕</th><th scope="col" class="bra">Bra ✓</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ki-svar endelig.docx</td><td>2026-11-30_naturfag_disposisjon_nora.docx</td></tr>
+<tr><td>medelevs tekst limt inn</td><td>ditt spørsmål, uten andres navn</td></tr>
+      </tbody>
+    </table>
+    <section class="rules">
+      <h2>Tre regler – det er alt du trenger å huske</h2>
+      <ol>
+        <li>Be om spørsmål, ikke fasit</li>
+<li>Sjekk ett faktum</li>
+<li>Ikke last opp andre</li>
+      </ol>
+    </section>
+    <p class="stuck"><strong>Står du fast?</strong> Spør sidemannen eller læreren. Det er helt vanlig å ikke kunne dette – ingen har lært deg det ordentlig, og det er skolens ansvar, ikke ditt.</p>
+  </main>
 </body>
 </html>
