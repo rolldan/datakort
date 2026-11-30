@@ -15,6 +15,7 @@ For å skrive ut en modul som PDF: bruk knappen **Skriv ut denne siden som PDF**
 | Side | Innhold |
 | --- | --- |
 | `index.html` | Kjøreplan for læreren, og den samlede oppgaven Klassebordet |
+| `filer/klassebordet-rot.zip` | Rotete mappe elevene laster ned i den samlede oppgaven |
 | `filhandtering.html` | Sted, filnavn, mapper, formater, OneDrive, utsnitt av skjermen |
 | `tekstbehandling.html` | Stiler, innholdsfortegnelse, lagring, PDF |
 | `regneark.html` | Ett ark, formler, dollarreferanse, diagram |
