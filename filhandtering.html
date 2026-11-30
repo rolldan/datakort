@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1 Filhåndtering — Datakort</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold">Hopp til innhold</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-mark" href="index.html">Datakort</a>
+      <p class="site-kicker">Grunnleggende IKT i videregående</p>
+      <nav class="site-nav" aria-label="Moduler">
+        <ol>
+          <li><a href="index.html">Kjøreplan</a></li>
+          <li><a href="filhandtering.html" aria-current="page">1 Filhåndtering</a></li>
+          <li><a href="tekstbehandling.html">2 Tekst</a></li>
+          <li><a href="regneark.html">3 Regneark</a></li>
+          <li><a href="presentasjon.html">4 Presentasjon</a></li>
+          <li><a href="samhandling.html">5 Samhandling</a></li>
+          <li><a href="sikkerhet.html">6 Sikkerhet</a></li>
+          <li><a href="ki.html">7 KI</a></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innhold">
+    <article class="sheet">
+      <header class="page-intro">
+        <p class="module-kicker">Modul 1 av 7</p>
+        <h1>Filhåndtering og digital orden</h1>
+        <p class="lede">Filer må ligge et sted du finner igjen, med et navn læreren kan sortere. Denne modulen dekker sted, navn, mapper, formater, OneDrive og utsnitt av skjermen.</p>
+        <div class="print-bar no-print">
+          <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
+          <p class="print-hint">Knappen åpner utskrift i nettleseren. Velg <strong>Lagre som PDF</strong>. Mac og PC bruker samme knapp. Navigasjon og knappen kommer ikke med. Dette er en PDF av denne modulen, ikke av en innlevering.</p>
+        </div>
+        <noscript><p class="noscript-hint">Uten skript: trykk <kbd>Cmd</kbd>+<kbd>P</kbd> på Mac eller <kbd>Ctrl</kbd>+<kbd>P</kbd> på PC, og velg Lagre som PDF.</p></noscript>
+      </header>
+
+      <section>
+        <h2>Hvor filene bor</h2>
+        <p>En fil er ikke «på pc-en» som ett sted. Den ligger i en mappe, på en disk eller i en konto. Stedet bestemmer om filen overlever en ødelagt maskin, og om du har den på telefonen.</p>
+        <table>
+          <caption>Fire steder elever faktisk bruker</caption>
+          <thead>
+            <tr>
+              <th scope="col">Sted</th>
+              <th scope="col">Hva det er</th>
+              <th scope="col">Bruk det til</th>
+              <th scope="col">Ikke bruk det til</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Lokal disk</th>
+              <td>Mappa på denne maskinen, ofte Dokumenter, uten OneDrive i stien.</td>
+              <td>Kladde mens du er offline, hvis du flytter den til skyen før du er ferdig for dagen.</td>
+              <td>Eneste kopi av en innlevering.</td>
+            </tr>
+            <tr>
+              <th scope="row">Nedlastinger</th>
+              <td>Mottaksmappe. Nettleseren slipper filer her.</td>
+              <td>Hente en fil, åpne den, flytte den med en gang.</td>
+              <td>Arkiv. Her blir alt hetende «oppgave (3).pdf».</td>
+            </tr>
+            <tr>
+              <th scope="row">Skrivebord</th>
+              <td>En flate du ser hele tiden, ikke et arkiv.</td>
+              <td>En fil du jobber med denne timen, og så flytter.</td>
+              <td>Semesterets arbeid, skjermbilder og «endelig»-kopier.</td>
+            </tr>
+            <tr>
+              <th scope="row">Sky (OneDrive med skolekonto)</th>
+              <td>Filer knyttet til skolekontoen. Kopi på nett, og ofte en mappe på maskinen som speiles.</td>
+              <td>Skolearbeid du skal finne igjen, levere eller åpne på en annen maskin.</td>
+              <td>Passordlister, bilder av andre uten samtykke, papirer fra praksis som er taushetsbelagt.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Notatblokker i OneNote ligger også i skolekontoen, ikke som løse filer på skrivebordet. Hvordan blokk, inndeling og deling virker, tar dere i <a href="samhandling.html#onenote">modul 5</a>.</p>
+        <div class="note">
+          <p>Noen skoler skrur på sikkerhetskopiering av Skrivebord og Dokumenter inn i OneDrive. Ikke gjett. Se på stien. Står det OneDrive i stien, er mappa en del av skyen. Står det bare <code>Skrivebord</code> eller <code>Desktop</code> uten OneDrive, er filen lokal.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Hvis maskinen dør</h2>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig</figcaption>
+            <p>Innleveringen ligger bare på denne bærbare, i Nedlastinger. Maskinen får vann over seg kvelden før fristen. Det finnes ingen annen kopi. Telefonen har den heller ikke.</p>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra</figcaption>
+            <p>Filen ligger i OneDrive på skolekontoen, og sky-ikonet viser at synkroniseringen er ferdig. Du kan åpne den på nett eller på en annen maskin. Den lokale kopien kan ryke uten at arbeidet ryker.</p>
+          </figure>
+        </div>
+        <ul>
+          <li>Én maskin og ingen sky er samme risiko som en minnepenn alene. Mister du tingen, mister du filen.</li>
+          <li>En fil som «ligger i OneDrive-mappa», men fortsatt har piler som snurrer, er ikke ferdig opplastet. Ikke steng lokket og løp.</li>
+          <li>Papirkurven i OneDrive på nett tar vare på slettede filer en stund. Versjonsloggen tar vare på eldre utgaver av samme fil. Det er bedre enn fem filer som alle heter endelig.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Navn på filer</h2>
+        <p>Et godt navn sier dato, fag eller oppdrag, hva filen er, og hvem som leverer. Datoen står først, som år-måned-dag, så sorterer mappa i tidsrekkefølge av seg selv.</p>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig</figcaption>
+            <ul class="names">
+              <li>endelig_endelig2.docx</li>
+              <li>NYESTE virkelig siste.docx</li>
+              <li>Dokument (47).docx</li>
+              <li>oppgave .docx</li>
+              <li>Nora sin oppgave.docx</li>
+              <li>kopi av kopi av rapport.docx</li>
+              <li>IMG_4088.jpg</li>
+              <li>Skjermbilde 2026-11-30 kl. 09.14.22.png</li>
+              <li>asdf.xlsx</li>
+              <li>30.11.26 oppgave.pdf</li>
+            </ul>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra</figcaption>
+            <ul class="names">
+              <li>2026-11-30_norsk_sjanger_nora-hansen.docx</li>
+              <li>2026-11-30_matte_prosent_ali-ahmed.xlsx</li>
+              <li>2026-11-30_helse_praksisnotat_mia-berg.docx</li>
+              <li>2026-11-30_historie_kilder_nora-hansen.pdf</li>
+              <li>2026-11-30_samfunn_figur-3_nora-hansen.png</li>
+              <li>2026-11-30_verksted_ordre-14_jonas-vik.xlsx</li>
+              <li>2026-03-12_naturfag_lab-ph_sara-li.pdf</li>
+              <li>2026-11-02_engelsk_essay_olav-hauge.docx</li>
+            </ul>
+          </figure>
+        </div>
+        <table>
+          <caption>Vaner som tåler innlevering</caption>
+          <thead>
+            <tr>
+              <th scope="col">Situasjon</th>
+              <th scope="col">Gjør dette</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Dato</th>
+              <td><code>2026-11-30</code> først i navnet. <code>30.11.26</code> og <code>03-12-2026</code> sorterer feil og kan leses som to ulike datoer.</td>
+            </tr>
+            <tr>
+              <th scope="row">Versjoner</th>
+              <td>Jobb i én fil. Eldre utgaver henter du i versjonsloggen i OneDrive. Trenger læreren versjon i navnet, bruk <code>v01</code>, <code>v02</code>. Aldri «endelig_endelig2».</td>
+            </tr>
+            <tr>
+              <th scope="row">Mellomrom</th>
+              <td>Mellomrom virker helt til en lenke eller et innleveringssystem ødelegger dem. Bruk bindestrek eller understrek.</td>
+            </tr>
+            <tr>
+              <th scope="row">Æ, Ø og Å</th>
+              <td>De er lov på norsk Mac, norsk Windows og i OneDrive. Bytt dem ut bare hvis systemet dere leverer i, avviser filen. Ikke skriv «ae» av gammel vane hvis det ikke trengs.</td>
+            </tr>
+            <tr>
+              <th scope="row">Innlevering</th>
+              <td>Mønster læreren kan sortere: <code>dato_fag_emne_fornavn-etternavn.filtype</code>. Følg mønsteret faglæreren har gitt, hvis det finnes et.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Mappestruktur</h2>
+        <p>Skill skole og privat. Under skole: skoleår, så fag, så hva filen er (arbeid eller innlevering). Yrkesfag bruker samme mønster med programfag eller oppdrag i stedet for fellesfag.</p>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig tre</figcaption>
+            <ul class="tree">
+              <li><span class="dir">Skrivebord</span>
+                <ul>
+                  <li><span class="file">Dokument1.docx</span></li>
+                  <li><span class="file">Dokument1 (1).docx</span></li>
+                  <li><span class="file">endelig.docx</span></li>
+                  <li><span class="file">endelig2.docx</span></li>
+                  <li><span class="file">Skjermbilde 2026-11-30 kl. 08.02.11.png</span></li>
+                  <li><span class="dir">Ny mappe</span></li>
+                  <li><span class="dir">Ny mappe (2)</span></li>
+                </ul>
+              </li>
+              <li><span class="dir">Nedlastinger</span>
+                <ul>
+                  <li><span class="file">oppgave.pdf</span></li>
+                  <li><span class="file">oppgave (3).pdf</span></li>
+                  <li><span class="file">random.mp4</span></li>
+                </ul>
+              </li>
+              <li><span class="dir">OneDrive</span>
+                <ul>
+                  <li><span class="file">Dokument.docx</span></li>
+                  <li><span class="file">Book.xlsx</span></li>
+                  <li><span class="dir">Privat</span>
+                    <ul>
+                      <li><span class="file">lege-epikrise.pdf</span></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+            <p>Alt ligger flatt. Privat legepapir ligger i en mappe som fort kan bli delt med klassen. «Ny mappe (2)» sier ingenting.</p>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra tre</figcaption>
+            <ul class="tree">
+              <li><span class="dir">OneDrive – Skolen</span>
+                <ul>
+                  <li><span class="dir">Skole</span>
+                    <ul>
+                      <li><span class="dir">2026-2027</span>
+                        <ul>
+                          <li><span class="dir">Norsk</span>
+                            <ul>
+                              <li><span class="dir">Arbeid</span></li>
+                              <li><span class="dir">Innleveringer</span>
+                                <ul>
+                                  <li><span class="file">2026-11-02_norsk_sjanger_nora-hansen.docx</span></li>
+                                </ul>
+                              </li>
+                            </ul>
+                          </li>
+                          <li><span class="dir">Matematikk</span>
+                            <ul>
+                              <li><span class="dir">Arbeid</span></li>
+                              <li><span class="dir">Innleveringer</span></li>
+                            </ul>
+                          </li>
+                          <li><span class="dir">Programfag</span>
+                            <ul>
+                              <li><span class="dir">Ordre</span></li>
+                              <li><span class="dir">Rapport</span></li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><span class="dir">Privat</span>
+                    <ul>
+                      <li><span class="dir">Ikke-del</span></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+            <p>Skole og privat er adskilt. Privat er ikke delt med læreren. Innleveringer ligger for seg, så du ikke sender en kladd.</p>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <h2>Formater</h2>
+        <table>
+          <caption>Velg format etter hva som skal skje med filen</caption>
+          <thead>
+            <tr>
+              <th scope="col">Format</th>
+              <th scope="col">Når</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">.docx .xlsx .pptx</th>
+              <td>Mens du jobber. Disse kan endres. Behold dem selv om du også leverer PDF.</td>
+            </tr>
+            <tr>
+              <th scope="row">.pdf</th>
+              <td>Når utseendet skal stå stille: innlevering, utskrift, noe læreren ikke skal redigere ved et uhell.</td>
+            </tr>
+            <tr>
+              <th scope="row">.png</th>
+              <td>Utsnitt av skjerm med tekst. Skarpere enn jpg til sånt.</td>
+            </tr>
+            <tr>
+              <th scope="row">.jpg</th>
+              <td>Foto. Dårlig valg for liten tekst fra et skjermbilde.</td>
+            </tr>
+            <tr>
+              <th scope="row">.mp4</th>
+              <td>Video. Legg den i samme mappe som presentasjonen, ikke bare på skrivebordet.</td>
+            </tr>
+            <tr>
+              <th scope="row">.zip</th>
+              <td>Når et system krever én fil og du har mange. En delt mappe er ofte bedre enn zip i e-post. Zip er ikke en backup-plan.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>OneDrive</h2>
+        <p>OneDrive er lagringsplassen knyttet til kontoen din. Med skolekontoen er det skolens sky, ikke den private Microsoft-kontoen. Mappa på maskinen og filene på nett skal være de samme, hvis synkroniseringen er ferdig.</p>
+        <p>Bruker skolen Google Disk, er vanene de samme: skolekonto, mappe, vent til opplastingen er ferdig, og lesetilgang når du deler. Knappene heter noe annet. Stegene under er OneDrive, fordi det er det Mac og PC på de fleste skoler er satt opp med.</p>
+        <p>Ikonene varierer litt mellom versjoner. Les teksten ved ikonet, ikke bare fargen.</p>
+        <ul class="status-list">
+          <li><strong>Ferdig synkronisert</strong> Hake eller sky med hake. Denne kopien er oppdatert i skyen. Læreren har den likevel ikke før du har delt den.</li>
+          <li><strong>Jobber</strong> Piler eller en ring som går. Vent. Ikke steng lokket, og ikke trekk ut nettet hvis du kan la være.</li>
+          <li><strong>Bare på nett</strong> Et skyomriss, uten hake. Filen vises i mappa, men den er ikke lastet ned. Den åpnes når du har nett. Du har ikke en offline-kopi ennå.</li>
+          <li><strong>Feil</strong> Kryss eller varseltrekant. Ikke anta at siste versjon er lagret. Les meldingen.</li>
+          <li><strong>Delt</strong> Et personmerke. Noen andre har tilgang. Det du endrer eller sletter, skjer i samme fil for dem.</li>
+          <li><strong>Konfliktkopi</strong> Navnet har fått et ekstra ledd, ofte maskinnavnet eller ordet konflikt. To maskiner endret filen uten å møtes. Ikke slett før du har sett hva som står i begge.</li>
+        </ul>
+
+        <h3>Deling er ikke en privat kopi</h3>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig</figcaption>
+            <p>Du deler arbeidsfila med redigering «så læreren kan se». En medelev åpner lenken og skriver over tabellen. Du har ikke en egen kopi. Konfliktkopien fra i går ligger ved siden av og heter noe med maskinnavn.</p>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra</figcaption>
+            <p>Læreren får lenke med lesetilgang til PDF-en. Du jobber videre i docx-filen, som ikke er delt med redigering. Skal to skrive i samme dokument med vilje, sier dere fra og bruker spor endringer, ikke en stille redigeringslenke.</p>
+          </figure>
+        </div>
+        <ul>
+          <li>Lesetilgang: mottakeren ser filen, men endrer den ikke.</li>
+          <li>Redigering: dere skriver i samme fil. Sletting er ekte.</li>
+          <li>«Kopier til min OneDrive» eller Last ned gir deg en egen fil. Da eier du kopien, og originalen ligger i fred.</li>
+          <li>Versjonslogg og papirkurv finner du på OneDrive på nett (office.com eller skolens OneDrive-side): høyreklikk filen, versjonslogg. Slettet fil kan ligge i papirkurven en begrenset tid. Ikke regn med at den ligger der hele året.</li>
+        </ul>
+
+        <h3>Slik kommer du i gang</h3>
+        <div class="platforms">
+          <section class="platform platform-mac" aria-labelledby="od-mac">
+            <h3 id="od-mac"><span class="badge badge-mac">Mac</span> OneDrive</h3>
+            <ol class="steps">
+              <li>Se etter sky-ikonet øverst til høyre i menylinjen. Mangler det: <kbd>Cmd</kbd>+<kbd>Mellomrom</kbd>, skriv OneDrive, og åpne appen.</li>
+              <li>Logg inn med skolekontoen. En privat Microsoft-konto er en annen sky.</li>
+              <li>Mappa vises i Finder, ofte i sidefeltet, med navn som «OneDrive – Skolenavn».</li>
+              <li>Lagre og dra skolearbeid dit. Klikk sky-ikonet og vent til synkroniseringen er ferdig.</li>
+              <li>Del: Ctrl-klikk filen i Finder, eller åpne den på nett, og velg Del. Sett «kan vise» når læreren bare skal lese. «Kan redigere» bare når dere skal skrive sammen.</li>
+            </ol>
+          </section>
+          <section class="platform platform-pc" aria-labelledby="od-pc">
+            <h3 id="od-pc"><span class="badge badge-pc">PC</span> OneDrive</h3>
+            <ol class="steps">
+              <li>Se etter sky-ikonet nede ved klokka. Klikk pilen ^ hvis ikonene er gjemt.</li>
+              <li>Logg inn med skolekontoen, ikke en privat konto.</li>
+              <li>Mappa ligger i Filutforsker, ofte i venstre felt, som «OneDrive – Skolenavn».</li>
+              <li>Lagre skolearbeid der. Hold musepekeren over ikonet og vent til det står at filene er oppdatert.</li>
+              <li>Del: høyreklikk filen, velg Del (Share hvis menyen er engelsk). Lesetilgang til innlevering. Redigering bare ved samskriving.</li>
+            </ol>
+          </section>
+        </div>
+        <p>Menyene kan hete Del eller Share, Kan vise eller Can view. Velg etter betydningen, ikke etter at du kjenner igjen ett bestemt ikon.</p>
+
+        <h3>Vanlige feil</h3>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig</figcaption>
+            <ul>
+              <li>To kontoer, og filen ble lagret i den private.</li>
+              <li>Arbeidet ligger i Nedlastinger. Læreren ser en tom skolemappe.</li>
+              <li>Lokket går igjen mens pilene fortsatt går.</li>
+              <li>Du redigerer konfliktkopien og originalen om hverandre.</li>
+              <li>Du tror haken betyr at læreren har levert for deg.</li>
+            </ul>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra</figcaption>
+            <ul>
+              <li>Skolekonto er den som er logget på. Du sjekker kontonavnet i sky-menyen.</li>
+              <li>Ny fil lagres direkte i fag-mappa.</li>
+              <li>Du venter på ferdig synk før du legger deg på bussen.</li>
+              <li>Du sammenligner konfliktkopiene, beholder innholdet, og rydder navnet.</li>
+              <li>Du deler en lenke med lesetilgang når arbeidet skal leveres.</li>
+            </ul>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skjermbilde av et utsnitt</h2>
+        <p>Ofte trenger du et avsnitt, en celle eller en feilmelding. Ikke hele skrivebordet med chat, karakterer og varsler. Ta utsnittet, og legg fila i fag-mappa med et navn. Standardnavnet fra maskinen er et dårlig navn.</p>
+        <div class="platforms">
+          <section class="platform platform-mac" aria-labelledby="skjerm-mac">
+            <h3 id="skjerm-mac"><span class="badge badge-mac">Mac</span> Utsnitt</h3>
+            <ol class="steps">
+              <li>Trykk <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd>. Pekeren blir et kryss.</li>
+              <li>Dra over området du vil ha. Slipp. Esc avbryter.</li>
+              <li>Hele skjermen er <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>3</kbd>. Bruk den sjelden.</li>
+              <li>Ett vindu: <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd>, deretter Mellomrom, og klikk vinduet.</li>
+              <li>Verktøylinje med valg: <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>5</kbd>. Der kan du også velge hvor bilder lagres. Ikke la dem bli liggende på skrivebordet.</li>
+              <li>Vil du lime inn uten å lagre fil: hold også <kbd>Ctrl</kbd>, altså <kbd>Ctrl</kbd>+<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd>, dra, og lim inn med <kbd>Cmd</kbd>+<kbd>V</kbd>.</li>
+            </ol>
+          </section>
+          <section class="platform platform-pc" aria-labelledby="skjerm-pc">
+            <h3 id="skjerm-pc"><span class="badge badge-pc">PC</span> Utsnitt</h3>
+            <ol class="steps">
+              <li>Trykk <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>. Skjermen dempes.</li>
+              <li>Velg rektangelutsnitt og dra over området.</li>
+              <li>Varslet som dukker opp, åpner bildet. Lim inn med <kbd>Ctrl</kbd>+<kbd>V</kbd> i dokumentet, eller lagre fra utklippsverktøyet.</li>
+              <li><kbd>Print Screen</kbd> tar hele skjermen til utklippstavlen. Det er feil verktøy når du bare trenger en tabell.</li>
+              <li><kbd>Alt</kbd>+<kbd>Print Screen</kbd> tar det aktive vinduet, fortsatt ofte for mye.</li>
+              <li><kbd>Win</kbd>+<kbd>Print Screen</kbd> lagrer hele skjermen i Bilder. Ikke bruk den til innlevering.</li>
+            </ol>
+          </section>
+        </div>
+        <p>Etterpå: lim inn der bildet hører hjemme, eller lagre fila. Gi den et navn med dato, fag og hva utsnittet viser. Flytt den fra skrivebordet eller Nedlastinger til fag-mappa. Se over bildet: ingen meldinger, ingen andres navn, ingen åpen chat.</p>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig</figcaption>
+            <ul class="names">
+              <li>Skrivebord / Skjermbilde 2026-11-30 kl. 09.14.22.png</li>
+              <li>Hele skjermen, med Teams og en karakterliste i hjørnet</li>
+              <li>Nedlastinger / image.png</li>
+            </ul>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra</figcaption>
+            <ul class="names">
+              <li>Skole / 2026-2027 / Samfunnsfag / 2026-11-30_samfunn_figur-3_nora-hansen.png</li>
+              <li>Bare diagrammet, ikke skrivebordet rundt</li>
+              <li>Samme bilde limt inn i rapporten, og fila ligger i mappa</li>
+            </ul>
+          </figure>
+        </div>
+      </section>
+
+      <section class="oppgave">
+        <h2>Oppgave</h2>
+        <p>Gjør dette på din egen maskin. Følg Mac- eller PC-ruta over, ikke sidemannens.</p>
+        <ol>
+          <li>Lag treet for i år i OneDrive: Skole, skoleår, to fag du faktisk har, og under hvert fag Arbeid og Innleveringer. Legg Privat ved siden av Skole, og ikke del den.</li>
+          <li>Ta en ekte fil du har (eller en tom dokumentfil) og lagre den i riktig mappe med dato, fag, emne og navnet ditt.</li>
+          <li>Ta et utsnitt av mappa, ikke hele skjermen. Lagre bildet i fag-mappa med et navn læreren forstår. Slett eller flytt standardfilen som ble liggende på skrivebordet.</li>
+          <li>Se på OneDrive-ikonet. Si ifra til læreren først når synkroniseringen er ferdig, og si hvilken konto som er logget på.</li>
+        </ol>
+      </section>
+
+      <div class="print-bar no-print">
+        <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
+        <p class="print-hint">Mac: PDF-meny i Safari, eller destinasjon «Lagre som PDF» i Chrome og Edge. PC: «Lagre som PDF» eller «Microsoft Print to PDF».</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer no-print">
+    <p class="pager">
+      <a href="index.html">Forrige: Kjøreplan</a>
+      <a href="tekstbehandling.html">Neste: Tekst</a>
+    </p>
+  </footer>
+</body>
+</html>
