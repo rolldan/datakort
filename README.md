@@ -2,6 +2,8 @@
 
 Statisk undervisningsside på bokmål for videregående. Ingen innlogging, ingen byggesteg, ingen eksterne biblioteker.
 
+Publisert på https://rolldan.github.io/datakort/ . `.nojekyll` ligger i rota så GitHub Pages serverer filene som de er, uten Jekyll.
+
 ## Åpne lokalt
 
 Åpne `index.html` i en nettleser. Dobbeltklikk fila, eller dra den inn i Chrome, Edge, Safari eller Firefox.
