@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3 Regneark — Datakort</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold">Hopp til innhold</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-mark" href="index.html">Datakort</a>
+      <p class="site-kicker">Grunnleggende IKT i videregående</p>
+      <nav class="site-nav" aria-label="Moduler">
+        <ol>
+          <li><a href="index.html">Kjøreplan</a></li>
+          <li><a href="filhandtering.html">1 Filhåndtering</a></li>
+          <li><a href="tekstbehandling.html">2 Tekst</a></li>
+          <li><a href="regneark.html" aria-current="page">3 Regneark</a></li>
+          <li><a href="presentasjon.html">4 Presentasjon</a></li>
+          <li><a href="samhandling.html">5 Samhandling</a></li>
+          <li><a href="sikkerhet.html">6 Sikkerhet</a></li>
+          <li><a href="ki.html">7 KI</a></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innhold">
+    <article class="sheet">
+      <header class="page-intro">
+        <p class="module-kicker">Modul 3 av 7</p>
+        <h1>Regneark</h1>
+        <p class="lede">Et regneark er et rutenett som regner. Ett ark skal ha ett formål. Tall skal være tall, overskrifter skal være overskrifter, og summen skal være en formel.</p>
+        <div class="print-bar no-print">
+          <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
+          <p class="print-hint">Knappen åpner utskrift i nettleseren. Velg <strong>Lagre som PDF</strong>. Mac og PC bruker samme knapp. Navigasjon og knappen kommer ikke med. Dette skriver ut modulen, ikke Excel-filen din.</p>
+        </div>
+        <noscript><p class="noscript-hint">Uten skript: trykk <kbd>Cmd</kbd>+<kbd>P</kbd> på Mac eller <kbd>Ctrl</kbd>+<kbd>P</kbd> på PC, og velg Lagre som PDF.</p></noscript>
+      </header>
+
+      <section>
+        <h2>Ett ark, ett formål</h2>
+        <p>Datatabellen bor på ett ark. Et diagram kan bo ved siden av eller på et ark som heter Diagram. Privat budsjett skal ikke ligge på arket du deler med læreren.</p>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig</figcaption>
+            <ul class="sheet-tabs">
+              <li class="is-active">Ark1</li>
+            </ul>
+            <div class="mini-sheet">
+              <table>
+                <tr>
+                  <td class="merged" colspan="4">Kantine denne uka + privat lunsj + notater</td>
+                </tr>
+                <tr>
+                  <td>kaffe</td>
+                  <td>mange</td>
+                  <td></td>
+                  <td>ca 1000</td>
+                </tr>
+                <tr>
+                  <td></td>
+                  <td></td>
+                  <td>husk melk</td>
+                  <td></td>
+                </tr>
+              </table>
+            </div>
+            <p>Sammenslått tittel, tom rad, tekst der det skulle vært tall, og sum skrevet inn for hånd.</p>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra</figcaption>
+            <ul class="sheet-tabs">
+              <li class="is-active">Data</li>
+              <li>Diagram</li>
+            </ul>
+            <div class="mini-sheet">
+              <table>
+                <tr>
+                  <th>Vare</th>
+                  <th>Antall</th>
+                  <th>Pris</th>
+                  <th>Linje</th>
+                </tr>
+                <tr>
+                  <td>Kaffe</td>
+                  <td>36</td>
+                  <td>28</td>
+                  <td>=B2*C2</td>
+                </tr>
+                <tr>
+                  <td>Bolle</td>
+                  <td>36</td>
+                  <td>22</td>
+                  <td>=B3*C3</td>
+                </tr>
+              </table>
+            </div>
+            <p>Én rad per vare. Overskrift i hver kolonne. Linjesum er formel. Tittelen på oppdraget står i filnavnet, ikke i en sammenslått celle.</p>
+          </figure>
+        </div>
+        <p>Ikke slå sammen celler i en tabell. Sortering og filter mister taket. Trenger du en tittel, legg den over tabellen i én celle, eller bruk filnavnet.</p>
+        <p>Lagre som <code>.xlsx</code> i fag-mappa med en gang: <code>2026-11-30_klassebordet_budsjett_fornavn-etternavn.xlsx</code>. Et bilde av tabellen er ikke et regneark.</p>
+      </section>
+
+      <section>
+        <h2>Tall som er tall</h2>
+        <p>På norsk Excel er desimaltegnet komma: <code>10,5</code>. Prosent og valuta setter du med formatering (Hjem, talformat, eller høyreklikk, Formater celler), ikke ved å skrive «kr» inne i cellen. «kr» gjør cellen til tekst, og summering hopper over den.</p>
+        <p>Datoer som skal sorteres, skrives som datoer, ikke som <code>12.3.26</code> i en tekstcelle.</p>
+      </section>
+
+      <section>
+        <h2>Formler elevene trenger</h2>
+        <p>Skolens Excel er ofte på norsk. Da heter funksjonene noe annet, og argumentene skilles med semikolon. Engelsk Excel bruker komma og de engelske navnene. Formelen gjør det samme.</p>
+        <table>
+          <caption>De tre formlene som dekker de fleste innleveringer</caption>
+          <thead>
+            <tr>
+              <th scope="col">Du vil</th>
+              <th scope="col">Norsk Excel</th>
+              <th scope="col">Engelsk Excel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Summere et område</th>
+              <td><code class="formula">=SUMMER(D2:D5)</code></td>
+              <td><code class="formula">=SUM(D2:D5)</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Gjennomsnitt</th>
+              <td><code class="formula">=GJENNOMSNITT(D2:D5)</code></td>
+              <td><code class="formula">=AVERAGE(D2:D5)</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Velge tekst ut fra et tall</th>
+              <td><code class="formula">=HVIS(D2&gt;=700;"stor linje";"vanlig")</code></td>
+              <td><code class="formula">=IF(D2&gt;=700,"stor linje","vanlig")</code></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Start alltid med <code>=</code>. Ganger er <code>*</code>. Plus er <code>+</code>.</p>
+        <div class="note">
+          <p>Dollartegnet <code>$</code> på norsk PC er <kbd>AltGr</kbd>+<kbd>4</kbd>. <kbd>Shift</kbd>+<kbd>4</kbd> gir ¤, og formelen blir ødelagt. På norsk Mac er <code>$</code> vanligvis <kbd>Shift</kbd>+<kbd>4</kbd>.</p>
+        </div>
+
+        <h3>Relativ og absolutt</h3>
+        <p>En vanlig referanse flytter seg når du kopierer formelen nedover. <code>=B2*C2</code> blir <code>=B3*C3</code> på neste rad. Det er riktig for linjesum.</p>
+        <p>En sats som skal være den samme på alle rader, låser du. Emballasje står i <code>F1</code>. Totalen er <code class="formula">=SUMMER(D2:D5)+$F$1</code>. Uten dollartegn blir <code>F1</code> til <code>F2</code> når formelen kopieres, og emballasjen forsvinner.</p>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig</figcaption>
+            <p><code class="formula">=D2*(1-F1)</code> kopiert nedover. Rad 3 leser F2, som er tom. Rabatten gjelder bare første linje, og ingen ser det før tallene er for lave.</p>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra</figcaption>
+            <p><code class="formula">=D2*(1-$F$1)</code>. F1 er låst. Linjesummen D2 får lov til å flytte seg. Du sjekker ved å klikke i to rader og lese formelen.</p>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <h2>Snarveier som ikke er like</h2>
+        <table>
+          <caption>Excel. Formlene er like. Tastene er ikke det.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Handling</th>
+              <th scope="col"><span class="badge badge-mac">Mac</span></th>
+              <th scope="col"><span class="badge badge-pc">PC</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Lagre</th>
+              <td><kbd>Cmd</kbd>+<kbd>S</kbd></td>
+              <td><kbd>Ctrl</kbd>+<kbd>S</kbd></td>
+            </tr>
+            <tr>
+              <th scope="row">Rediger cellen</th>
+              <td><kbd>Control</kbd>+<kbd>U</kbd> (Control, ikke Cmd)</td>
+              <td><kbd>F2</kbd> (noen bærbare: <kbd>Fn</kbd>+<kbd>F2</kbd>)</td>
+            </tr>
+            <tr>
+              <th scope="row">Lås referanse med $</th>
+              <td><kbd>Cmd</kbd>+<kbd>T</kbd> mens du redigerer referansen</td>
+              <td><kbd>F4</kbd> mens du redigerer referansen</td>
+            </tr>
+            <tr>
+              <th scope="row">Autosummer</th>
+              <td><kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd></td>
+              <td><kbd>Alt</kbd>+<kbd>=</kbd></td>
+            </tr>
+            <tr>
+              <th scope="row">Fyll nedover</th>
+              <td><kbd>Cmd</kbd>+<kbd>D</kbd></td>
+              <td><kbd>Ctrl</kbd>+<kbd>D</kbd></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Filter slår du på via Data, Filtrer. På PC virker også <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd>. På Mac: bruk menyen hvis snarveien gjør noe annet. Filter trenger en sammenhengende tabell med overskrift og uten sammenslåtte celler og tomme rader midt i.</p>
+        <p>Diagram: merk tabellen inkludert overskriftene, Sett inn, og velg diagram. Søyle når du sammenligner varer. Linje når noe endrer seg over tid. Kake bare når delene er få og utgjør en helhet. Et diagram med tolv tynne kakestykker skjuler mer enn det viser.</p>
+      </section>
+
+      <section>
+        <h2>Sortering</h2>
+        <div class="compare">
+          <figure class="example example-bad">
+            <figcaption>Dårlig</figcaption>
+            <p>Du sorterer kolonne B, antall, og glemmer de andre kolonnene. Kaffe får bollens pris. Eller du har slått sammen tittelraden, og Excel nekter, eller sorterer overskriften inn i tallene.</p>
+          </figure>
+          <figure class="example example-good">
+            <figcaption>Bra</figcaption>
+            <p>Du klikker én celle i tabellen, velger Sorter, og tar med hele rader. Overskriften er merket som overskrift. Du sorterer en kopi hvis originalrekkefølgen er selve svaret.</p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="oppgave">
+        <h2>Oppgave</h2>
+        <p>Bruk tallene fra <a href="index.html#samlet-oppgave">Klassebordet</a>, eller bytt varene til noe fra ditt eget fag. Strukturen skal være den samme.</p>
+        <ol>
+          <li>Lagre fila i riktig mappe før du fyller inn tall.</li>
+          <li>Kolonner: Vare, Antall, Pris, Linje, Merknad. Ingen sammenslåtte celler. Ingen tomme rader i tabellen.</li>
+          <li>Linje er formel. Under tabellen: <code class="formula">=SUMMER(D2:D5)</code> (eller SUM hvis Excel er engelsk).</li>
+          <li>Skriv 150 i <code>F1</code> og merk cellen Emballasje. Totalt skal være summen pluss <code>$F$1</code>.</li>
+          <li>I Merknad: HVIS som skriver «stor linje» når linjen er 700 eller mer, ellers «vanlig».</li>
+          <li>Klikk i to linje-celler og i totalen. Les formlene høyt. Riktige linjer er 1008, 792, 480 og 675. Totalt med emballasje er 3105, men bare hvis cellen inneholder en formel.</li>
+        </ol>
+      </section>
+
+      <div class="print-bar no-print">
+        <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
+        <p class="print-hint">Mac: PDF-meny i Safari, eller destinasjon «Lagre som PDF» i Chrome og Edge. PC: «Lagre som PDF» eller «Microsoft Print to PDF».</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer no-print">
+    <p class="pager">
+      <a href="tekstbehandling.html">Forrige: Tekst</a>
+      <a href="presentasjon.html">Neste: Presentasjon</a>
+    </p>
+  </footer>
+</body>
+</html>
