@@ -1,29 +1,25 @@
-# Datakort — grunnleggende IKT
+# Mappeløftet – elevark
 
-Statisk undervisningsside på bokmål for videregående. Ingen innlogging, ingen byggesteg, ingen eksterne biblioteker.
+Korte ark på bokmål. Ett ark per tema. PC og Mac er hver sin side der tastene er ulike.
 
-Publisert på https://rolldan.github.io/datakort/ . `.nojekyll` ligger i rota så GitHub Pages serverer filene som de er, uten Jekyll.
+Publisert på https://rolldan.github.io/datakort/ . `.nojekyll` ligger i rota så GitHub Pages serverer filene som de er.
 
 ## Åpne lokalt
 
-Åpne `index.html` i en nettleser. Dobbeltklikk fila, eller dra den inn i Chrome, Edge, Safari eller Firefox.
+Åpne `index.html` i en nettleser.
 
-Mac og PC bruker de samme filene. Det trengs ingen installasjon og ingen konto for å lese sidene.
+Knappen **Skriv ut denne siden som PDF** bruker nettleserens utskrift. Velg **Lagre som PDF**. Knappen kommer ikke med på arket.
 
-For å skrive ut en modul som PDF: bruk knappen **Skriv ut denne siden som PDF** på siden du står på. Den åpner nettleserens utskrift. Velg **Lagre som PDF**. Navigasjonen og knappen følger ikke med.
-
-## Sider
+## Ark
 
 | Side | Innhold |
 | --- | --- |
-| `index.html` | Kjøreplan for læreren, og den samlede oppgaven Klassebordet |
-| `filer/klassebordet-rot.zip` | Rotete mappe elevene laster ned i den samlede oppgaven |
-| `filhandtering.html` | Sted, filnavn, mapper, formater, OneDrive, utsnitt av skjermen |
-| `tekstbehandling.html` | Stiler, innholdsfortegnelse, lagring, PDF |
-| `regneark.html` | Ett ark, formler, dollarreferanse, diagram |
-| `presentasjon.html` | Lysbilder, mal, video som ikke dør |
-| `samhandling.html` | E-post, møter, OneNote, deling og personvern |
-| `sikkerhet.html` | Passord, phishing, søk og avsender |
-| `ki.html` | Beskjed til verktøyet, faktasjekk, det du ikke limer inn |
-
-OneNote ligger i samhandling. Skjermbilde av utsnitt ligger i filhåndtering. Begge viser Mac og PC der klikkveien er ulik.
+| `index.html` | Inngang til arkene |
+| `finn-fila-pc.html` / `finn-fila-mac.html` | Skapet, OneDrive, navn, utsnitt |
+| `tekst-pc.html` / `tekst-mac.html` | Stiler, innholdsliste, PDF |
+| `regneark-pc.html` / `regneark-mac.html` | Formler, låst referanse |
+| `presentasjon-pc.html` / `presentasjon-mac.html` | Lysbilde, mal, video |
+| `samhandling.html` | E-post, OneNote, møte |
+| `sikkerhet.html` | Passord, lenker, søk |
+| `ki.html` | Spørsmål til KI, ikke andres data |
+| `filer/klassebordet-rot.zip` | Rotete mappe, lenket fra Finn fila di |
