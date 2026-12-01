@@ -1,4 +1,4 @@
-# Mappeløftet – elevark
+# RuData – elevark
 
 Korte ark på bokmål. Sju moduler. PC og Mac er hver sin side der tastene er ulike.
 
