@@ -2,17 +2,67 @@
 <html lang="nb">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url=index.html">
-  <title>Presentasjon — RuData</title>
-  <link rel="canonical" href="index.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ett lysbilde, ett poeng — RuData</title>
   <link rel="stylesheet" href="css/stil.css">
 </head>
 <body>
-  <main class="sheet">
-    <h1>Arket har flyttet</h1>
+  <a class="skip-link" href="#ark">Hopp til arket</a>
+  <main class="sheet" id="ark">
+    <nav class="meny no-print" aria-label="Meny">
+      <a href="index.html">Til forsiden</a>
+    </nav>
+    <p class="print-bar no-print">
+      <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
+    </p>
+    <p class="print-hint no-print">Velg Lagre som PDF. Knappen og menyen kommer ikke med på arket.</p>
+    <h1>Ett lysbilde, ett poeng</h1>
     <p class="sub">RuData – elevark</p>
     <hr class="rule">
-    <p><a href="index.html">Til arkene</a></p>
+    <section class="cabinet">
+      <h2>Slik skal lysbildet se ut:</h2>
+      <div class="tree">Ett lysbilde
+  9. april
+  mørk tekst, lys bunn
+  høyst åtte ord
+Malen styrer skriften
+Video i samme mappe som pptx</div>
+    </section>
+    <h2 class="h-orange">Dette gjelder begge maskiner</h2>
+    <ol class="steps">
+      <li><strong>Ett poeng:</strong> høyst åtte ord. Resten sier du.</li>
+      <li><strong>Kontrast:</strong> mørk tekst på lys bunn, eller lys på mørk. Ikke grå på grå.</li>
+      <li><strong>Malen:</strong> Visning → Lysbildemal. Endre det øverste, så følger de nye lysbildene med.</li>
+      <li><strong>Video:</strong> samme mappe som presentasjonen. Prøv den på en annen maskin.</li>
+      <li><strong>Deling:</strong> PDF når du skal dele ut. Behold pptx.</li>
+    </ol>
+    <h2 class="h-teal" id="navn">Dårlig og bra</h2>
+    <table aria-labelledby="navn">
+      <thead>
+        <tr><th scope="col">Dårlig ✕</th><th scope="col" class="bra">Bra ✓</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>presentasjon endelig.pptx</td><td>2026-11-30_samfunn_9april_nora.pptx</td></tr>
+        <tr><td>video bare på skrivebordet</td><td>video i samme mappe som pptx</td></tr>
+        <tr><td>grå på grå</td><td>mørk tekst, lys bunn</td></tr>
+      </tbody>
+    </table>
+    <section class="rules">
+      <h2>Tre regler – det er alt du trenger å huske</h2>
+      <ol>
+        <li>Ett poeng per lysbilde</li>
+        <li>Endre malen, ikke hvert lysbilde</li>
+        <li>Test videoen på en annen maskin</li>
+      </ol>
+    </section>
+    <section class="cabinet maskin">
+      <h2>Velg maskin:</h2>
+      <ul class="choices">
+        <li><a href="presentasjon-pc.html">PC</a></li>
+        <li><a href="presentasjon-mac.html">Mac</a></li>
+      </ul>
+    </section>
+    <p class="stuck"><strong>Står du fast?</strong> Spør sidemannen eller læreren. Det er helt vanlig å ikke kunne dette – ingen har lært deg det ordentlig, og det er skolens ansvar, ikke ditt.</p>
   </main>
 </body>
 </html>

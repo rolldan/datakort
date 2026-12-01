@@ -2,17 +2,68 @@
 <html lang="nb">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url=index.html">
-  <title>Regneark — RuData</title>
-  <link rel="canonical" href="index.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regn i et ark — RuData</title>
   <link rel="stylesheet" href="css/stil.css">
 </head>
 <body>
-  <main class="sheet">
-    <h1>Arket har flyttet</h1>
+  <a class="skip-link" href="#ark">Hopp til arket</a>
+  <main class="sheet" id="ark">
+    <nav class="meny no-print" aria-label="Meny">
+      <a href="index.html">Til forsiden</a>
+    </nav>
+    <p class="print-bar no-print">
+      <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
+    </p>
+    <p class="print-hint no-print">Velg Lagre som PDF. Knappen og menyen kommer ikke med på arket.</p>
+    <h1>Regn i et ark</h1>
     <p class="sub">RuData – elevark</p>
     <hr class="rule">
-    <p><a href="index.html">Til arkene</a></p>
+    <section class="cabinet">
+      <h2>Slik skal tabellen se ut:</h2>
+      <div class="tree">Vare      Antall   Pris   Linje
+Kaffe     36       28     =B2*C2
+Bolle     36       22     =B3*C3
+Sum                         =SUMMER(D2:D3)
+Snitt                       =GJENNOMSNITT(D2:D3)
+Emballasje i F1, låst: $F$1</div>
+    </section>
+    <h2 class="h-orange">Dette gjelder begge maskiner</h2>
+    <ol class="steps">
+      <li><strong>Tabellen:</strong> overskrift i hver kolonne. Ikke slå sammen celler. Tall som tall, ikke tekst.</li>
+      <li><strong>Linje:</strong> =B2*C2, og dra formelen ned.</li>
+      <li><strong>Sum og snitt:</strong> =SUMMER og =GJENNOMSNITT. Engelsk Excel: SUM og AVERAGE, med komma.</li>
+      <li><strong>Lås en sats:</strong> emballasje i F1 skrives $F$1, så den ikke flytter seg når du drar.</li>
+      <li><strong>Stor linje:</strong> =HVIS. Engelsk: IF.</li>
+      <li><strong>Diagram:</strong> søyle når du sammenligner. Ikke en stor kake. Ikke tast summen selv.</li>
+    </ol>
+    <h2 class="h-teal" id="navn">Dårlig og bra</h2>
+    <table aria-labelledby="navn">
+      <thead>
+        <tr><th scope="col">Dårlig ✕</th><th scope="col" class="bra">Bra ✓</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Budsjett ny (1).xlsx</td><td>2026-11-30_dugnad_budsjett_nora.xlsx</td></tr>
+        <tr><td>TOTALT 3000 skrevet inn</td><td>formelen =SUMMER(D2:D5)</td></tr>
+        <tr><td>stor kake</td><td>søyle når du sammenligner</td></tr>
+      </tbody>
+    </table>
+    <section class="rules">
+      <h2>Tre regler – det er alt du trenger å huske</h2>
+      <ol>
+        <li>Ett ark, ett formål</li>
+        <li>Summen er en formel</li>
+        <li>Ikke slå sammen celler</li>
+      </ol>
+    </section>
+    <section class="cabinet maskin">
+      <h2>Velg maskin:</h2>
+      <ul class="choices">
+        <li><a href="regneark-pc.html">PC</a></li>
+        <li><a href="regneark-mac.html">Mac</a></li>
+      </ul>
+    </section>
+    <p class="stuck"><strong>Står du fast?</strong> Spør sidemannen eller læreren. Det er helt vanlig å ikke kunne dette – ingen har lært deg det ordentlig, og det er skolens ansvar, ikke ditt.</p>
   </main>
 </body>
 </html>
