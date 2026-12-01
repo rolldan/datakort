@@ -9,19 +9,62 @@
 <body>
   <a class="skip-link" href="#ark">Hopp til arket</a>
   <main class="sheet" id="ark">
-    <p class="toplink no-print"><a href="index.html">Alle ark</a></p>
+    <nav class="meny no-print" aria-label="Meny">
+      <a href="index.html">Til forsiden</a>
+    </nav>
+    <p class="print-bar no-print">
+      <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
+    </p>
+    <p class="print-hint no-print">Velg Lagre som PDF. Knappen og menyen kommer ikke med på arket.</p>
     <h1>Skriv til læreren</h1>
     <p class="sub">RuData – elevark</p>
     <hr class="rule">
     <section class="cabinet">
+      <h2>Slik skal notatene se ut:</h2>
+      <div class="tree">Notatblokk   Norsk
+  └ Sjanger
+      └ 2026-11-30 Sjanger i timen
+E-post: emne med fag og navn
+Del: kan vise
+Kalender: tid og lenke</div>
+    </section>
+    <h2 class="h-orange">Dette gjelder begge maskiner</h2>
+    <ol class="steps">
+      <li><strong>E-post:</strong> emne med fag og navn. Første setning er saken.</li>
+      <li><strong>Fila:</strong> lenke fra OneDrive, lesetilgang. Vedlegg bare hvis læreren ber om PDF.</li>
+      <li><strong>OneNote:</strong> notatblokk per fag, inndeling per tema, side med dato. Åpnes på office.com.</li>
+      <li><strong>Hva hører hvor:</strong> notater i OneNote. Innlevering i Word.</li>
+      <li><strong>Deling:</strong> lærerens skoleadresse, kan vise. Ikke en privat blokk.</li>
+      <li><strong>Møte:</strong> mikrofon av når du ikke snakker. Del vinduet, ikke hele skjermen. Invitasjon med tid og lenke.</li>
+      <li><strong>Ikke send:</strong> karakterer, bilder av andre, papirer fra praksis, eller bilder du ikke har lov til.</li>
+    </ol>
+    <h2 class="h-teal" id="navn">Dårlig og bra</h2>
+    <table aria-labelledby="navn">
+      <thead>
+        <tr><th scope="col">Dårlig ✕</th><th scope="col" class="bra">Bra ✓</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Uten tittel</td><td>2026-11-30 Sjanger i timen</td></tr>
+        <tr><td>hei.docx på skrivebordet</td><td>lenke, lesetilgang, fag i emnefeltet</td></tr>
+        <tr><td>bilde fra et søk</td><td>bilde du har lov til å bruke</td></tr>
+      </tbody>
+    </table>
+    <section class="rules">
+      <h2>Tre regler – det er alt du trenger å huske</h2>
+      <ol>
+        <li>Emnefelt som sier hva saken er</li>
+        <li>Lesetilgang når læreren bare skal se</li>
+        <li>Notater i OneNote, innlevering i Word</li>
+      </ol>
+    </section>
+    <section class="cabinet maskin">
       <h2>Velg maskin:</h2>
       <ul class="choices">
-        <li><a href="samhandling-pc.html">Skriv til læreren – PC</a></li>
-        <li><a href="samhandling-mac.html">Skriv til læreren – Mac</a></li>
+        <li><a href="samhandling-pc.html">PC</a></li>
+        <li><a href="samhandling-mac.html">Mac</a></li>
       </ul>
     </section>
-    <p class="lead">PC og Mac er hver sin side, fordi tastene er ulike.</p>
-    <p><a href="index.html">Alle sju arkene</a></p>
+    <p class="stuck"><strong>Står du fast?</strong> Spør sidemannen eller læreren. Det er helt vanlig å ikke kunne dette – ingen har lært deg det ordentlig, og det er skolens ansvar, ikke ditt.</p>
   </main>
 </body>
 </html>

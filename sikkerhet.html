@@ -9,19 +9,61 @@
 <body>
   <a class="skip-link" href="#ark">Hopp til arket</a>
   <main class="sheet" id="ark">
-    <p class="toplink no-print"><a href="index.html">Alle ark</a></p>
+    <nav class="meny no-print" aria-label="Meny">
+      <a href="index.html">Til forsiden</a>
+    </nav>
+    <p class="print-bar no-print">
+      <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
+    </p>
+    <p class="print-hint no-print">Velg Lagre som PDF. Knappen og menyen kommer ikke med på arket.</p>
     <h1>Stopp før du klikker</h1>
     <p class="sub">RuData – elevark</p>
     <hr class="rule">
     <section class="cabinet">
+      <h2>Slik skal innloggingen se ut:</h2>
+      <div class="tree">Skolekonto
+  langt passord, bare der
+  totrinn på
+  ingen passordfil
+Du skriver adressen selv
+Du leser avsenderen</div>
+    </section>
+    <h2 class="h-orange">Dette gjelder begge maskiner</h2>
+    <ol class="steps">
+      <li><strong>Passord:</strong> langt, og bare til skolen. Ikke det samme som til spill.</li>
+      <li><strong>Totrinn:</strong> slå på der skolen tilbyr det. Del ikke koden.</li>
+      <li><strong>Ingen passordfil:</strong> ikke passord.txt. Bruk passordlageret skolen godkjenner.</li>
+      <li><strong>Haste-epost:</strong> ber den om passord, ikke klikk lenken. Skriv skolens adresse selv.</li>
+      <li><strong>Avsender:</strong> se på adressen bak navnet. «Rektor» kan være hvem som helst.</li>
+      <li><strong>Søk:</strong> frasen i anførselstegn. Sjekk hvem som skrev, og når. Reklame er ikke en kilde.</li>
+    </ol>
+    <h2 class="h-teal" id="navn">Dårlig og bra</h2>
+    <table aria-labelledby="navn">
+      <thead>
+        <tr><th scope="col">Dårlig ✕</th><th scope="col" class="bra">Bra ✓</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>passord.txt</td><td>ikke en fil. Bruk passordlageret.</td></tr>
+        <tr><td>lenke i en haste-epost</td><td>du skriver skolens adresse selv</td></tr>
+        <tr><td>reklame øverst i søket</td><td>hvem skrev det, og når</td></tr>
+      </tbody>
+    </table>
+    <section class="rules">
+      <h2>Tre regler – det er alt du trenger å huske</h2>
+      <ol>
+        <li>Eget passord til skolen</li>
+        <li>Ikke klikk haste-lenker</li>
+        <li>Sjekk avsender og dato</li>
+      </ol>
+    </section>
+    <section class="cabinet maskin">
       <h2>Velg maskin:</h2>
       <ul class="choices">
-        <li><a href="sikkerhet-pc.html">Stopp før du klikker – PC</a></li>
-        <li><a href="sikkerhet-mac.html">Stopp før du klikker – Mac</a></li>
+        <li><a href="sikkerhet-pc.html">PC</a></li>
+        <li><a href="sikkerhet-mac.html">Mac</a></li>
       </ul>
     </section>
-    <p class="lead">PC og Mac er hver sin side, fordi tastene er ulike.</p>
-    <p><a href="index.html">Alle sju arkene</a></p>
+    <p class="stuck"><strong>Står du fast?</strong> Spør sidemannen eller læreren. Det er helt vanlig å ikke kunne dette – ingen har lært deg det ordentlig, og det er skolens ansvar, ikke ditt.</p>
   </main>
 </body>
 </html>

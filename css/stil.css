@@ -76,6 +76,24 @@ body {
   background: #1b2c50;
 }
 
+.meny {
+  margin: 0 0 0.85rem;
+}
+
+.meny a {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.75rem;
+}
+
+.meny a:hover {
+  background: #1b2c50;
+}
+
 .print-hint,
 .toplink {
   margin: 0.35rem 0 0;
@@ -244,7 +262,7 @@ th.bra {
 
 .arkliste li {
   display: grid;
-  grid-template-columns: 1.35rem 1fr auto;
+  grid-template-columns: 1.35rem 1fr;
   gap: 0.35rem 0.6rem;
   align-items: baseline;
   padding: 0.38rem 0;
@@ -302,6 +320,26 @@ th.bra {
   margin: 0.15rem 0;
 }
 
+.maskin .choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.maskin .choices li {
+  margin: 0;
+}
+
+.maskin .choices a {
+  display: inline-block;
+  min-width: 7.5rem;
+  text-align: center;
+  border: 2px solid var(--navy);
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  text-decoration: none;
+}
+
 .pair {
   display: flex;
   flex-wrap: wrap;
@@ -322,14 +360,6 @@ a:hover {
 
   h1 {
     font-size: 1.55rem;
-  }
-
-  .arkliste li {
-    grid-template-columns: 1.35rem 1fr;
-  }
-
-  .arkliste .valg {
-    grid-column: 2;
   }
 
   .rules ol {

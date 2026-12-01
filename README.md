@@ -6,7 +6,7 @@ Publisert på https://rolldan.github.io/datakort/ . `.nojekyll` ligger i rota s�
 
 ## Åpne lokalt
 
-Åpne `index.html` i en nettleser. Forsiden lister alle arkene.
+Åpne `index.html` i en nettleser. Forsiden lister alle temaene. Klikk på temaet går til teorisiden. Der velger du PC eller Mac. Menyen **Til forsiden** ligger øverst på alle sider.
 
 Knappen **Skriv ut denne siden som PDF** bruker nettleserens utskrift. Velg **Lagre som PDF**. Knappen kommer ikke med på arket.
 
@@ -14,7 +14,14 @@ Knappen **Skriv ut denne siden som PDF** bruker nettleserens utskrift. Velg **La
 
 | Side | Innhold |
 | --- | --- |
-| `index.html` | Alle sju arkene |
+| `index.html` | Alle sju temaene |
+| `finn-fila.html` | Teori, deretter PC eller Mac |
+| `tekst.html` | Teori, deretter PC eller Mac |
+| `regneark.html` | Teori, deretter PC eller Mac |
+| `presentasjon.html` | Teori, deretter PC eller Mac |
+| `samhandling.html` | Teori, deretter PC eller Mac |
+| `sikkerhet.html` | Teori, deretter PC eller Mac |
+| `ki.html` | Teori, deretter PC eller Mac |
 | `finn-fila-pc.html` / `finn-fila-mac.html` | Skapet, OneDrive, navn, utsnitt |
 | `tekst-pc.html` / `tekst-mac.html` | Stiler, innholdsliste, kilde, PDF |
 | `regneark-pc.html` / `regneark-mac.html` | Formler, låst referanse, diagram |
