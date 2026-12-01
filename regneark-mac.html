@@ -13,30 +13,28 @@
     <p class="print-bar no-print">
       <button type="button" class="print-button" onclick="window.print()">Skriv ut denne siden som PDF</button>
     </p>
-    <p class="print-hint no-print">Velg Lagre som PDF. Knappen og menyen kommer ikke med på arket. Mac og PC bruker samme knapp.</p>
+    <p class="print-hint no-print">Velg Lagre som PDF. Knappen og menyen kommer ikke med på arket.</p>
     <h1>Regn i et ark – Mac</h1>
     <p class="sub">Mappeløftet – elevark</p>
     <hr class="rule">
     <section class="cabinet">
-      <h2>Slik skal skapet ditt se ut:</h2>
-      <div class="tree">OneDrive
-  └ <strong>SKOLE</strong>
-      ├ <strong>MDD</strong>
-      │   ├ Noter
-      │   ├ Prosjekter
-      │   └ Innleveringer
-      ├ <strong>Norsk</strong>
-      └ <strong>… ett fag = én mappe</strong></div>
+      <h2>Slik skal tabellen se ut:</h2>
+      <div class="tree">Vare      Antall   Pris   Linje
+Kaffe     36       28     =B2*C2
+Bolle     36       22     =B3*C3
+Sum                         =SUMMER(D2:D3)
+Snitt                       =GJENNOMSNITT(D2:D3)
+Emballasje i F1, låst: $F$1</div>
     </section>
     <h2 class="h-orange">Gjør dette én gang (10 min)</h2>
     <ol class="steps">
-            <li><strong>Lagre i SKOLE med en gang:</strong> Cmd + Shift + S. Filtype xlsx.</li>
-      <li><strong>Tabellen:</strong> overskrift i hver kolonne. Ikke slå sammen celler. Søyle når du sammenligner, ikke en stor kake.</li>
+      <li><strong>Lagre i SKOLE med en gang:</strong> Cmd + Shift + S. Filtype xlsx.</li>
+      <li><strong>Tabellen:</strong> overskrift i hver kolonne. Ikke slå sammen celler. Tall som tall, ikke tekst.</li>
       <li><strong>Linje:</strong> skriv =B2*C2 og dra formelen ned.</li>
-      <li><strong>Sum:</strong> =SUMMER(D2:D5). Engelsk Excel: =SUM(D2:D5), med komma.</li>
+      <li><strong>Sum:</strong> =SUMMER(D2:D5). Snitt: =GJENNOMSNITT(D2:D5). Engelsk Excel: SUM og AVERAGE, med komma.</li>
       <li><strong>Lås en sats:</strong> emballasje står i F1. Klikk F1 i formelen og trykk Cmd + T, så det står $F$1. $ er Shift + 4.</li>
-      <li><strong>Stor linje:</strong> =HVIS(D2>=700;"stor linje";"vanlig"). Engelsk: IF og komma.</li>
-      <li><strong>Ikke tast summen selv:</strong> cellen skal starte med =.</li>
+      <li><strong>Stor linje:</strong> =HVIS(D2&gt;=700;&quot;stor linje&quot;;&quot;vanlig&quot;). Engelsk: IF og komma.</li>
+      <li><strong>Diagram:</strong> søyle når du sammenligner. Ikke en stor kake. Ikke tast summen selv.</li>
     </ol>
     <h2 class="h-teal" id="taster">Hurtigtaster</h2>
     <table aria-labelledby="taster">
@@ -45,28 +43,29 @@
       </thead>
       <tbody>
         <tr><td>Lagre</td><td>Cmd + S</td></tr>
-<tr><td>Rediger cellen</td><td>Control + U</td></tr>
-<tr><td>Lås referanse ($)</td><td>Cmd + T</td></tr>
-<tr><td>Autosummer</td><td>Cmd + Shift + T</td></tr>
-<tr><td>Dollartegn $</td><td>Shift + 4</td></tr>
+        <tr><td>Rediger cellen</td><td>Control + U</td></tr>
+        <tr><td>Lås referanse ($)</td><td>Cmd + T</td></tr>
+        <tr><td>Autosummer</td><td>Cmd + Shift + T</td></tr>
+        <tr><td>Dollartegn $</td><td>Shift + 4</td></tr>
       </tbody>
     </table>
-    <h2 class="h-teal" id="navn">Gode filnavn</h2>
+    <h2 class="h-teal" id="navn">Dårlig og bra</h2>
     <table aria-labelledby="navn">
       <thead>
         <tr><th scope="col">Dårlig ✕</th><th scope="col" class="bra">Bra ✓</th></tr>
       </thead>
       <tbody>
         <tr><td>Budsjett ny (1).xlsx</td><td>2026-11-30_dugnad_budsjett_nora.xlsx</td></tr>
-<tr><td>TOTALT 3000 skrevet inn</td><td>formelen =SUMMER(D2:D5)</td></tr>
+        <tr><td>TOTALT 3000 skrevet inn</td><td>formelen =SUMMER(D2:D5)</td></tr>
+        <tr><td>stor kake</td><td>søyle når du sammenligner</td></tr>
       </tbody>
     </table>
     <section class="rules">
       <h2>Tre regler – det er alt du trenger å huske</h2>
       <ol>
         <li>Ett ark, ett formål</li>
-<li>Summen er en formel</li>
-<li>Ikke slå sammen celler</li>
+        <li>Summen er en formel</li>
+        <li>Ikke slå sammen celler</li>
       </ol>
     </section>
     <p class="stuck"><strong>Står du fast?</strong> Spør sidemannen eller læreren. Det er helt vanlig å ikke kunne dette – ingen har lært deg det ordentlig, og det er skolens ansvar, ikke ditt.</p>
