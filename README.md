@@ -30,3 +30,4 @@ Knappen **Skriv ut denne siden som PDF** bruker nettleserens utskrift. Velg **La
 | `sikkerhet-pc.html` / `sikkerhet-mac.html` | Passord, lenker, søk |
 | `ki-pc.html` / `ki-mac.html` | Spørsmål til KI, ikke andres data |
 | `filer/klassebordet-rot.zip` | Rotete mappe, lenket fra forsiden og Finn fila di |
+| `bilder/` | Tegningene på forsiden, temasidene og arkene (SVG) |
