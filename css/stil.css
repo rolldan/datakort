@@ -262,9 +262,9 @@ th.bra {
 
 .arkliste li {
   display: grid;
-  grid-template-columns: 1.35rem 1fr;
+  grid-template-columns: 1.35rem 1fr auto;
   gap: 0.35rem 0.6rem;
-  align-items: baseline;
+  align-items: center;
   padding: 0.38rem 0;
   border-bottom: 1px solid rgba(37, 55, 97, 0.16);
   color: var(--navy);
@@ -353,6 +353,93 @@ a:hover {
   text-decoration-thickness: 2px;
 }
 
+/* Illustrasjoner */
+
+td {
+  overflow-wrap: anywhere;
+}
+
+.arkliste img {
+  width: 4.5rem;
+  height: 4.2rem;
+  object-fit: contain;
+}
+
+.skap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.skap img {
+  width: 11.5rem;
+  height: auto;
+  flex: none;
+}
+
+.skap.bred img {
+  width: 9rem;
+}
+
+.trinn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.trinn img {
+  width: 6.5rem;
+  height: auto;
+  flex: none;
+}
+
+ol.med-bilder li + li {
+  border-top: 1px solid var(--line);
+  padding-top: 0.28rem;
+}
+
+.navnelapp {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.3rem;
+  margin: 0.35rem 0 0.5rem;
+}
+
+.navnelapp .del {
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.navnelapp b {
+  display: block;
+  border: 2px solid var(--navy);
+  border-radius: 6px;
+  padding: 0.2rem 0.55rem;
+  color: var(--navy);
+  font-size: 1.05rem;
+}
+
+.navnelapp i {
+  font-style: normal;
+  font-weight: 700;
+  padding-top: 0.25rem;
+}
+
+.navnelapp .dato b {
+  background: #f3cfae;
+}
+
+.navnelapp .fag b {
+  background: #bfdcdc;
+}
+
+.navnelapp .hva b {
+  background: var(--beige);
+}
+
 @media (max-width: 520px) {
   .sheet {
     padding: 0.9rem 0.8rem 2rem;
@@ -368,6 +455,25 @@ a:hover {
 
   .rules li + li {
     margin-top: 0.15rem;
+  }
+
+  .skap {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.6rem;
+  }
+
+  .skap img {
+    width: 10rem;
+    align-self: center;
+  }
+
+  .trinn {
+    gap: 0.6rem;
+  }
+
+  .trinn img {
+    width: 5rem;
   }
 }
 
@@ -439,6 +545,25 @@ a:hover {
   ol.steps {
     break-inside: avoid;
     page-break-inside: avoid;
+  }
+
+  .skap img,
+  .skap.bred img {
+    width: 7.5rem;
+  }
+
+  .arkliste img {
+    height: 3rem;
+  }
+
+  .trinn img {
+    width: 5rem;
+  }
+
+  .navnelapp {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    break-inside: avoid;
   }
 
   .cabinet,
